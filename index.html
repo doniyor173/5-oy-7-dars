@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>d_kamalov</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="container main-content">
+    <section class="hero">
+      <div class="hero-card">
+        <h2>Ma'lumot uslubini tanlang</h2>
+
+        <div class="select-row">
+          <select id="styleSelect" aria-label="Uslubni tanlang">
+            <option value="adventure"> Sarguzasht</option>
+            <option value="comedy"> Komediya</option>
+            <option value="drama"> Drama</option>
+            <option value="romance"> Romantika</option>
+          </select>
+        </div>
+      </div>
+    </section>
+
+    <section class="cards">
+      <article class="card">
+        <h3>Maqolalar</h3>
+        <p class="api-link" id="postsLink">https://jsonbek.uz/api/posts?style=adventure</p>
+        <div class="card-actions">
+          <button class="btn copy-btn" data-target="postsLink">Nusxalash</button>
+        </div>
+      </article>
+
+      <article class="card">
+        <h3>Izohlar</h3>
+        <p class="api-link" id="commentsLink">https://jsonbek.uz/api/comments?style=adventure</p>
+        <div class="card-actions">
+          <button class="btn copy-btn" data-target="commentsLink">Nusxalash</button>
+        </div>
+      </article>
+
+      <article class="card">
+        <h3>Albomlar</h3>
+        <p class="api-link" id="albumsLink">https://jsonbek.uz/api/albums?style=adventure</p>
+        <div class="card-actions">
+          <button class="btn copy-btn" data-target="albumsLink">Nusxalash</button>
+        </div>
+      </article>
+    </section>
+  </main>
+
+  <div id="toast" class="toast" aria-hidden="true">Nusxalandi!</div>
+
+  <script src="script.js"></script>
+</body>
+</html>
